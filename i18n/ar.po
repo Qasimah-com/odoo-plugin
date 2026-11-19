@@ -1,0 +1,510 @@
+# Arabic translation of payment_qasimha.
+# This file contains the translation of the following modules:
+# 	* payment_qasimha
+#
+msgid ""
+msgstr ""
+"Project-Id-Version: Odoo Server 17.0-20260908\n"
+"Report-Msgid-Bugs-To: \n"
+"POT-Creation-Date: 2026-09-26 08:51+0000\n"
+"PO-Revision-Date: 2026-09-26 08:51+0000\n"
+"Last-Translator: \n"
+"Language-Team: Qasimha\n"
+"Language: ar\n"
+"MIME-Version: 1.0\n"
+"Content-Type: text/plain; charset=UTF-8\n"
+"Content-Transfer-Encoding: \n"
+"Plural-Forms: nplurals=6; plural=n==0 ? 0 : n==1 ? 1 : n==2 ? 2 : n%100>=3 && n%100<=10 ? 3 : n%100>=11 && n%100<=99 ? 4 : 5;\n"
+
+#. module: payment_qasimha
+#: model_terms:ir.ui.view,arch_db:payment_qasimha.payment_transaction_form
+msgid "Cancel Qasimha Checkout"
+msgstr "إلغاء عملية الدفع عبر قسّمها"
+
+#. module: payment_qasimha
+#: model_terms:ir.ui.view,arch_db:payment_qasimha.payment_transaction_form
+msgid "Cancel the open Qasimha checkout for this transaction?"
+msgstr "هل تريد إلغاء عملية الدفع المفتوحة عبر قسّمها لهذه المعاملة؟"
+
+#. module: payment_qasimha
+#: model:ir.model.fields,field_description:payment_qasimha.field_payment_provider__code
+msgid "Code"
+msgstr "الرمز"
+
+#. module: payment_qasimha
+#. odoo-python
+#: code:addons/payment_qasimha/models/payment_provider.py:0
+#, python-format
+msgid ""
+"Connected to Qasimha (%(environment)s, key %(key)s). Orders: %(all)s in "
+"total, %(captured)s captured, %(refunded)s refunded, %(cancelled)s "
+"cancelled."
+msgstr "تم الاتصال بقسّمها (%(environment)s، المفتاح %(key)s). الطلبات: %(all)s إجمالًا، %(captured)s مُحصَّلة، %(refunded)s مستردة، %(cancelled)s ملغاة."
+
+#. module: payment_qasimha
+#: model:ir.model.fields,field_description:payment_qasimha.field_payment_qasimha_webhook_event__create_uid
+msgid "Created by"
+msgstr "أنشئ بواسطة"
+
+#. module: payment_qasimha
+#: model:ir.model.fields,field_description:payment_qasimha.field_payment_qasimha_webhook_event__create_date
+msgid "Created on"
+msgstr "أنشئ في"
+
+#. module: payment_qasimha
+#: model:ir.model.fields,field_description:payment_qasimha.field_payment_qasimha_webhook_event__display_name
+msgid "Display Name"
+msgstr "اسم العرض"
+
+#. module: payment_qasimha
+#: model:ir.model.fields,field_description:payment_qasimha.field_payment_qasimha_webhook_event__event_id
+msgid "Event"
+msgstr "الحدث"
+
+#. module: payment_qasimha
+#: model:ir.model.fields,help:payment_qasimha.field_payment_provider__qasimha_webhook_secret
+msgid "Filled by 'Register webhook', or pasted from the Merchant Portal."
+msgstr "يُملأ بواسطة \"تسجيل الويب هوك\" أو يُلصق من بوابة التاجر."
+
+#. module: payment_qasimha
+#: model_terms:ir.ui.view,arch_db:payment_qasimha.payment_transaction_form
+msgid "Fulfil on Qasimha"
+msgstr "تأكيد التسليم في قسّمها"
+
+#. module: payment_qasimha
+#: model:ir.model.fields,field_description:payment_qasimha.field_payment_transaction__qasimha_fulfilled
+msgid "Fulfilled on Qasimha"
+msgstr "تم تأكيد التسليم في قسّمها"
+
+#. module: payment_qasimha
+#: model:ir.model.fields,help:payment_qasimha.field_payment_provider__qasimha_max_amount
+msgid "Hide Qasimha above this order total. Leave 0 for no maximum."
+msgstr "إخفاء قسّمها عندما يتجاوز إجمالي الطلب هذا المبلغ. اترك 0 لعدم تحديد حد أقصى."
+
+#. module: payment_qasimha
+#: model:ir.model.fields,help:payment_qasimha.field_payment_provider__qasimha_min_amount
+msgid "Hide Qasimha below this order total. Leave 0 for no minimum."
+msgstr "إخفاء قسّمها عندما يقل إجمالي الطلب عن هذا المبلغ. اترك 0 لعدم تحديد حد أدنى."
+
+#. module: payment_qasimha
+#: model:ir.model.fields,field_description:payment_qasimha.field_payment_qasimha_webhook_event__id
+msgid "ID"
+msgstr "المعرّف"
+
+#. module: payment_qasimha
+#: model:ir.model.fields,field_description:payment_qasimha.field_payment_provider__qasimha_widget_product
+msgid "Instalment badge on product pages"
+msgstr "شارة التقسيط في صفحات المنتجات"
+
+#. module: payment_qasimha
+#: model:ir.model.fields,field_description:payment_qasimha.field_payment_provider__qasimha_widget_cart
+msgid "Instalment badge on the cart"
+msgstr "شارة التقسيط في سلة التسوق"
+
+#. module: payment_qasimha
+#: model:ir.model.fields,field_description:payment_qasimha.field_payment_qasimha_webhook_event__write_uid
+msgid "Last Updated by"
+msgstr "آخر تحديث بواسطة"
+
+#. module: payment_qasimha
+#: model:ir.model.fields,field_description:payment_qasimha.field_payment_qasimha_webhook_event__write_date
+msgid "Last Updated on"
+msgstr "آخر تحديث في"
+
+#. module: payment_qasimha
+#. odoo-python
+#: code:addons/payment_qasimha/models/payment_transaction.py:0
+#, python-format
+msgid "No transaction found matching reference %s."
+msgstr "لم يُعثر على معاملة تطابق المرجع %s."
+
+#. module: payment_qasimha
+#: model:ir.model.fields,field_description:payment_qasimha.field_payment_qasimha_webhook_event__outcome
+msgid "Outcome"
+msgstr "النتيجة"
+
+#. module: payment_qasimha
+#. odoo-python
+#: code:addons/payment_qasimha/models/payment_transaction.py:0
+#, python-format
+msgid "Payment %s"
+msgstr "دفعة %s"
+
+#. module: payment_qasimha
+#: model:ir.model,name:payment_qasimha.model_payment_provider
+msgid "Payment Provider"
+msgstr "مزوّد الدفع"
+
+#. module: payment_qasimha
+#: model:ir.model,name:payment_qasimha.model_payment_transaction
+msgid "Payment Transaction"
+msgstr "معاملة الدفع"
+
+#. module: payment_qasimha
+#. odoo-python
+#: code:addons/payment_qasimha/models/payment_provider.py:0
+#, python-format
+msgid ""
+"Payment with Qasimha was not approved due to financial ineligibility. Please"
+" choose another payment method."
+msgstr "لم تتم الموافقة على الدفع عبر قسّمها لعدم الملائمة المالية. يرجى اختيار طريقة دفع أخرى."
+
+#. module: payment_qasimha
+#: model:ir.model.fields.selection,name:payment_qasimha.selection__payment_provider__qasimha_environment__production
+msgid "Production"
+msgstr "الإنتاج"
+
+#. module: payment_qasimha
+#. odoo-python
+#: code:addons/payment_qasimha/models/payment_provider.py:0
+#: model:ir.model.fields.selection,name:payment_qasimha.selection__payment_provider__code__qasimha
+#: model:payment.provider,name:payment_qasimha.payment_provider_qasimha
+#: model_terms:ir.ui.view,arch_db:payment_qasimha.payment_provider_form
+#, python-format
+msgid "Qasimha"
+msgstr "قسّمها"
+
+#. module: payment_qasimha
+#: model:ir.model.fields,field_description:payment_qasimha.field_payment_transaction__qasimha_payment_url
+msgid "Qasimha Checkout URL"
+msgstr "رابط الدفع عبر قسّمها"
+
+#. module: payment_qasimha
+#: model:ir.model.fields,field_description:payment_qasimha.field_payment_provider__qasimha_environment
+msgid "Qasimha Environment"
+msgstr "بيئة قسّمها"
+
+#. module: payment_qasimha
+#: model:ir.model.fields,field_description:payment_qasimha.field_payment_provider__qasimha_max_amount
+msgid "Qasimha Maximum Amount"
+msgstr "الحد الأقصى لمبلغ قسّمها"
+
+#. module: payment_qasimha
+#: model:ir.model.fields,field_description:payment_qasimha.field_payment_provider__qasimha_min_amount
+msgid "Qasimha Minimum Amount"
+msgstr "الحد الأدنى لمبلغ قسّمها"
+
+#. module: payment_qasimha
+#: model:ir.model.fields,field_description:payment_qasimha.field_payment_transaction__qasimha_order_id
+msgid "Qasimha Order"
+msgstr "طلب قسّمها"
+
+#. module: payment_qasimha
+#: model:ir.model.fields,field_description:payment_qasimha.field_payment_provider__qasimha_publishable_key
+msgid "Qasimha Publishable Key"
+msgstr "مفتاح قسّمها القابل للنشر"
+
+#. module: payment_qasimha
+#: model:ir.model.fields,field_description:payment_qasimha.field_payment_transaction__qasimha_return_token
+msgid "Qasimha Return Token"
+msgstr "رمز العودة من قسّمها"
+
+#. module: payment_qasimha
+#: model:ir.model.fields,field_description:payment_qasimha.field_payment_provider__qasimha_api_key
+msgid "Qasimha Secret Key"
+msgstr "مفتاح قسّمها السري"
+
+#. module: payment_qasimha
+#: model:ir.model.fields,field_description:payment_qasimha.field_payment_provider__qasimha_webhook_endpoint_id
+msgid "Qasimha Webhook Endpoint"
+msgstr "نقطة ويب هوك قسّمها"
+
+#. module: payment_qasimha
+#: model:ir.model,name:payment_qasimha.model_payment_qasimha_webhook_event
+msgid "Qasimha Webhook Event"
+msgstr "حدث ويب هوك قسّمها"
+
+#. module: payment_qasimha
+#: model:ir.model.fields,field_description:payment_qasimha.field_payment_provider__qasimha_webhook_secret
+msgid "Qasimha Webhook Secret"
+msgstr "سر ويب هوك قسّمها"
+
+#. module: payment_qasimha
+#. odoo-python
+#: code:addons/payment_qasimha/models/payment_provider.py:0
+#, python-format
+msgid "Qasimha amount limits cannot be negative."
+msgstr "لا يمكن أن تكون حدود مبالغ قسّمها سالبة."
+
+#. module: payment_qasimha
+#. odoo-python
+#: code:addons/payment_qasimha/models/payment_provider.py:0
+#, python-format
+msgid "Qasimha did not accept the connection: %s"
+msgstr "لم تقبل قسّمها الاتصال: %s"
+
+#. module: payment_qasimha
+#. odoo-python
+#: code:addons/payment_qasimha/models/payment_transaction.py:0
+#, python-format
+msgid "Qasimha did not accept the fulfilment: %s"
+msgstr "لم تقبل قسّمها تأكيد التسليم: %s"
+
+#. module: payment_qasimha
+#. odoo-python
+#: code:addons/payment_qasimha/models/payment_transaction.py:0
+#, python-format
+msgid "Qasimha did not accept the refund: %s"
+msgstr "لم تقبل قسّمها الاسترداد: %s"
+
+#. module: payment_qasimha
+#. odoo-python
+#: code:addons/payment_qasimha/models/payment_provider.py:0
+#, python-format
+msgid "Qasimha did not register the webhook: %s"
+msgstr "لم تسجّل قسّمها الويب هوك: %s"
+
+#. module: payment_qasimha
+#. odoo-python
+#: code:addons/payment_qasimha/models/payment_provider.py:0
+#, python-format
+msgid ""
+"Qasimha is not available right now. Please choose another payment method."
+msgstr "قسّمها غير متاحة حاليًا. يرجى اختيار طريقة دفع أخرى."
+
+#. module: payment_qasimha
+#. odoo-python
+#: code:addons/payment_qasimha/models/payment_transaction.py:0
+#, python-format
+msgid "Qasimha order %s marked as fulfilled."
+msgstr "تم تعليم طلب قسّمها %s كمُسلَّم."
+
+#. module: payment_qasimha
+#. odoo-python
+#: code:addons/payment_qasimha/models/payment_transaction.py:0
+#, python-format
+msgid ""
+"Qasimha reported a refund of %(amount)s on order %(order)s (event "
+"%(event)s). Record a matching refund here if it was issued from the Merchant"
+" Portal."
+msgstr "أبلغت قسّمها عن استرداد بمبلغ %(amount)s على الطلب %(order)s (الحدث %(event)s). سجّل استردادًا مطابقًا هنا إذا كان قد صدر من بوابة التاجر."
+
+#. module: payment_qasimha
+#. odoo-python
+#: code:addons/payment_qasimha/models/payment_transaction.py:0
+#, python-format
+msgid "Refund of %s"
+msgstr "استرداد %s"
+
+#. module: payment_qasimha
+#: model_terms:ir.ui.view,arch_db:payment_qasimha.payment_provider_form
+msgid "Register webhook"
+msgstr "تسجيل الويب هوك"
+
+#. module: payment_qasimha
+#: model:ir.model,name:payment_qasimha.model_sale_order
+msgid "Sales Order"
+msgstr "أمر البيع"
+
+#. module: payment_qasimha
+#: model:ir.model.fields.selection,name:payment_qasimha.selection__payment_provider__qasimha_environment__sandbox
+msgid "Sandbox"
+msgstr "البيئة التجريبية"
+
+#. module: payment_qasimha
+#: model:ir.model.fields,help:payment_qasimha.field_payment_provider__qasimha_environment
+msgid ""
+"Sandbox uses sk_test_ keys against the test host; Production uses sk_live_ "
+"keys."
+msgstr "تستخدم البيئة التجريبية مفاتيح sk_test_ مع خادم الاختبار؛ ويستخدم الإنتاج مفاتيح sk_live_."
+
+#. module: payment_qasimha
+#: model_terms:ir.ui.view,arch_db:payment_qasimha.payment_provider_form
+msgid "Test connection"
+msgstr "اختبار الاتصال"
+
+#. module: payment_qasimha
+#. odoo-python
+#: code:addons/payment_qasimha/models/payment_provider.py:0
+#, python-format
+msgid "The Qasimha checkout expired before payment."
+msgstr "انتهت صلاحية عملية الدفع عبر قسّمها قبل السداد."
+
+#. module: payment_qasimha
+#. odoo-python
+#: code:addons/payment_qasimha/models/payment_transaction.py:0
+#, python-format
+msgid ""
+"The Qasimha checkout of %s could not be cancelled; it may already be closed."
+msgstr "تعذّر إلغاء عملية الدفع عبر قسّمها للمعاملة %s؛ قد تكون مغلقة بالفعل."
+
+#. module: payment_qasimha
+#. odoo-python
+#: code:addons/payment_qasimha/models/payment_provider.py:0
+#, python-format
+msgid "The Qasimha checkout was cancelled before payment."
+msgstr "أُلغيت عملية الدفع عبر قسّمها قبل السداد."
+
+#. module: payment_qasimha
+#. odoo-python
+#: code:addons/payment_qasimha/models/payment_provider.py:0
+#, python-format
+msgid "The Qasimha minimum amount is above the maximum amount."
+msgstr "الحد الأدنى لمبلغ قسّمها أعلى من الحد الأقصى."
+
+#. module: payment_qasimha
+#. odoo-python
+#: code:addons/payment_qasimha/models/payment_provider.py:0
+#, python-format
+msgid "The Qasimha order was voided."
+msgstr "تم إبطال طلب قسّمها."
+
+#. module: payment_qasimha
+#. odoo-python
+#: code:addons/payment_qasimha/models/payment_provider.py:0
+#, python-format
+msgid ""
+"The Qasimha payment could not be matched to this order. Please contact the "
+"store."
+msgstr "تعذّرت مطابقة الدفع عبر قسّمها مع هذا الطلب. يرجى التواصل مع المتجر."
+
+#. module: payment_qasimha
+#. odoo-python
+#: code:addons/payment_qasimha/models/payment_provider.py:0
+#, python-format
+msgid ""
+"The Qasimha publishable key and secret key belong to different environments."
+msgstr "مفتاح قسّمها القابل للنشر والمفتاح السري ينتميان إلى بيئتين مختلفتين."
+
+#. module: payment_qasimha
+#. odoo-python
+#: code:addons/payment_qasimha/models/payment_provider.py:0
+#, python-format
+msgid "The Qasimha publishable key must start with pk_test_ or pk_live_."
+msgstr "يجب أن يبدأ مفتاح قسّمها القابل للنشر بـ pk_test_ أو pk_live_."
+
+#. module: payment_qasimha
+#. odoo-python
+#: code:addons/payment_qasimha/models/payment_provider.py:0
+#, python-format
+msgid ""
+"The Qasimha secret key belongs to the %(key)s environment, not to "
+"%(chosen)s."
+msgstr "ينتمي مفتاح قسّمها السري إلى بيئة %(key)s وليس %(chosen)s."
+
+#. module: payment_qasimha
+#. odoo-python
+#: code:addons/payment_qasimha/models/payment_provider.py:0
+#, python-format
+msgid "The Qasimha secret key must start with sk_test_ or sk_live_."
+msgstr "يجب أن يبدأ مفتاح قسّمها السري بـ sk_test_ أو sk_live_."
+
+#. module: payment_qasimha
+#: model:ir.model.fields,help:payment_qasimha.field_payment_provider__qasimha_api_key
+msgid ""
+"The merchant secret key (sk_test_... or sk_live_...). It never leaves the "
+"server."
+msgstr "المفتاح السري للتاجر (sk_test_... أو sk_live_...). لا يغادر الخادم أبدًا."
+
+#. module: payment_qasimha
+#. odoo-python
+#: code:addons/payment_qasimha/models/payment_transaction.py:0
+#, python-format
+msgid "The order could not be read back from Qasimha."
+msgstr "تعذّرت قراءة الطلب من قسّمها."
+
+#. module: payment_qasimha
+#. odoo-python
+#: code:addons/payment_qasimha/models/payment_transaction.py:0
+#, python-format
+msgid "The return token does not match transaction %s."
+msgstr "رمز العودة لا يطابق المعاملة %s."
+
+#. module: payment_qasimha
+#: model:ir.model.fields,help:payment_qasimha.field_payment_provider__code
+msgid "The technical code of this payment provider."
+msgstr "الرمز التقني لمزوّد الدفع هذا."
+
+#. module: payment_qasimha
+#. odoo-python
+#: code:addons/payment_qasimha/models/payment_provider.py:0
+#, python-format
+msgid ""
+"The webhook URL must be reachable over HTTPS; the current base URL is %s."
+msgstr "يجب أن يكون رابط الويب هوك متاحًا عبر HTTPS؛ الرابط الأساسي الحالي هو %s."
+
+#. module: payment_qasimha
+#: model:ir.model.constraint,message:payment_qasimha.constraint_payment_qasimha_webhook_event_event_id_unique
+msgid "This webhook event was already received."
+msgstr "تم استلام حدث الويب هوك هذا من قبل."
+
+#. module: payment_qasimha
+#: model:ir.model.fields,field_description:payment_qasimha.field_payment_qasimha_webhook_event__transaction_id
+msgid "Transaction"
+msgstr "المعاملة"
+
+#. module: payment_qasimha
+#. odoo-python
+#: code:addons/payment_qasimha/models/payment_transaction.py:0
+#, python-format
+msgid "Transaction %s has no Qasimha order to fulfil."
+msgstr "المعاملة %s ليس لها طلب قسّمها لتأكيد تسليمه."
+
+#. module: payment_qasimha
+#. odoo-python
+#: code:addons/payment_qasimha/models/payment_transaction.py:0
+#, python-format
+msgid "Transaction %s has no Qasimha order to refund."
+msgstr "المعاملة %s ليس لها طلب قسّمها لاسترداده."
+
+#. module: payment_qasimha
+#: model:ir.model.fields,field_description:payment_qasimha.field_payment_qasimha_webhook_event__event_type
+msgid "Type"
+msgstr "النوع"
+
+#. module: payment_qasimha
+#. odoo-python
+#: code:addons/payment_qasimha/models/payment_provider.py:0
+#, python-format
+msgid "Webhook %s registered; its signing secret has been stored."
+msgstr "تم تسجيل الويب هوك %s وحُفظ سر التوقيع الخاص به."
+
+#. module: payment_qasimha
+#: model:ir.model.fields,field_description:payment_qasimha.field_payment_provider__qasimha_webhook_url
+msgid "Webhook URL"
+msgstr "رابط الويب هوك"
+
+#. module: payment_qasimha
+#. odoo-python
+#: code:addons/payment_qasimha/models/payment_provider.py:0
+#, python-format
+msgid ""
+"Webhook endpoint %s is already registered for this provider. Rotate its "
+"secret from the Merchant Portal and paste the new secret here."
+msgstr "نقطة الويب هوك %s مسجّلة بالفعل لهذا المزوّد. قم بتدوير سرّها من بوابة التاجر والصق السر الجديد هنا."
+
+#. module: payment_qasimha
+#. odoo-python
+#: code:addons/payment_qasimha/models/payment_provider.py:0
+#, python-format
+msgid ""
+"Your Qasimha payment was not completed. Please try again or choose another "
+"payment method."
+msgstr "لم يكتمل الدفع عبر قسّمها. يرجى المحاولة مرة أخرى أو اختيار طريقة دفع أخرى."
+
+#. module: payment_qasimha
+#: model_terms:payment.provider,auth_msg:payment_qasimha.payment_provider_qasimha
+msgid "Your payment has been authorized."
+msgstr "تم اعتماد دفعتك."
+
+#. module: payment_qasimha
+#: model_terms:payment.provider,cancel_msg:payment_qasimha.payment_provider_qasimha
+msgid "Your payment has been cancelled."
+msgstr "تم إلغاء دفعتك."
+
+#. module: payment_qasimha
+#: model_terms:payment.provider,pending_msg:payment_qasimha.payment_provider_qasimha
+msgid ""
+"Your payment has been successfully processed but is waiting for approval."
+msgstr "تمت معالجة دفعتك بنجاح وهي بانتظار الموافقة."
+
+#. module: payment_qasimha
+#: model_terms:payment.provider,done_msg:payment_qasimha.payment_provider_qasimha
+msgid "Your payment has been successfully processed."
+msgstr "تمت معالجة دفعتك بنجاح."
+
+#. module: payment_qasimha
+#: model:ir.model.fields,help:payment_qasimha.field_payment_provider__qasimha_publishable_key
+msgid ""
+"pk_test_... or pk_live_..., used only by the on-site instalment widget."
+msgstr "pk_test_... أو pk_live_...، يُستخدم فقط بواسطة شارة التقسيط في الموقع."

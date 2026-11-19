@@ -1,0 +1,32 @@
+{
+    'name': "Payment Provider: Qasimha",
+    'version': '17.0.1.0.0',
+    'category': 'Accounting/Payment Providers',
+    'sequence': 350,
+    'summary': "Pay in instalments with Qasimha (Saudi Arabia).",
+    'description': "Qasimha hosted checkout on the Odoo payment form: signed webhooks, refunds, on-site instalment badge.",
+    'author': "Qasimha",
+    'website': 'https://github.com/qasimha/odoo',
+    'license': 'LGPL-3',
+    'depends': ['payment', 'website_sale'],
+    'data': [
+        'security/ir.model.access.csv',
+        'views/payment_qasimha_templates.xml',
+        'views/payment_provider_views.xml',
+        'views/payment_transaction_views.xml',
+        'data/payment_method_data.xml',
+        'data/payment_provider_data.xml',
+    ],
+    'assets': {
+        'web.assets_frontend': [
+            'payment_qasimha/static/src/js/qasimha_website.js',
+            'payment_qasimha/static/src/js/qasimha-widget.js',
+        ],
+    },
+    'external_dependencies': {'python': ['requests']},
+    'post_init_hook': 'post_init_hook',
+    'uninstall_hook': 'uninstall_hook',
+    'images': ['static/description/icon.png'],
+    'installable': True,
+    'application': False,
+}

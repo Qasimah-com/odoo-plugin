@@ -1,0 +1,25 @@
+<section class="oe_container">
+    <div class="oe_row oe_spaced">
+        <h2 class="oe_slogan">Qasimha</h2>
+        <h3 class="oe_slogan">Pay in instalments, Saudi Arabia</h3>
+        <div class="oe_span12">
+            <p class="oe_mt32">
+                Adds Qasimha as a payment provider on Odoo eCommerce. The shopper picks Qasimha at checkout,
+                is sent to the hosted Qasimha checkout, and comes back to the store once the order is confirmed.
+                The order is marked paid only after the module reads it back from the Qasimha API.
+            </p>
+            <ul>
+                <li>Redirect flow on Odoo's standard payment form; no card data touches the store.</li>
+                <li>Instalment badge on product pages and the cart, card snippet on the payment step.</li>
+                <li>Signed webhooks with de-duplication; the shopper's return is never trusted on its own.</li>
+                <li>Partial refunds from the transaction, fulfilment on Qasimha, cancellation of open checkouts.</li>
+                <li>Sandbox and production environments, Arabic and English.</li>
+            </ul>
+            <p>
+                Configure it under Invoicing / Website &rarr; Configuration &rarr; Payment Providers &rarr; Qasimha:
+                environment, secret key, publishable key, then "Register webhook". The store currency must be SAR
+                and the site must be served over HTTPS.
+            </p>
+        </div>
+    </div>
+</section>

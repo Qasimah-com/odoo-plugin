@@ -1,0 +1,49 @@
+<?xml version="1.0" encoding="utf-8"?>
+<odoo>
+
+    <template id="redirect_form">
+        <!-- The hosted checkout URL carries a query string; a GET form would drop it, so each parameter travels as a hidden input. -->
+        <form t-att-action="api_url" method="get">
+            <t t-foreach="url_params" t-as="param">
+                <input type="hidden" t-att-name="param" t-att-value="url_params[param]"/>
+            </t>
+        </form>
+    </template>
+
+    <template id="inline_form">
+        <t t-set="qasimha_snippet" t-value="request.env['payment.provider'].sudo()._qasimha_widget_values('checkout', amount, request.env['website'].get_current_website())"/>
+        <qasimha-widget t-if="qasimha_snippet" type="card-snippet"
+                        t-att-data-qasimha-public-key="qasimha_snippet['public_key']"
+                        t-att-data-qasimha-lang="qasimha_snippet['lang']"/>
+    </template>
+
+    <template id="widget_summary" name="Qasimha instalment badge">
+        <t t-set="qasimha_badge" t-value="request.env['payment.provider'].sudo()._qasimha_widget_values(placement, amount, request.env['website'].get_current_website())"/>
+        <div t-if="qasimha_badge" class="o_qasimha_badge my-2" t-att-data-qasimha-placement="placement">
+            <qasimha-widget type="summary"
+                            t-att-amount="qasimha_badge['amount']"
+                            t-att-inline-type="qasimha_badge['inline_type']"
+                            t-att-data-qasimha-public-key="qasimha_badge['public_key']"
+                            t-att-data-qasimha-lang="qasimha_badge['lang']"/>
+        </div>
+    </template>
+
+    <template id="product_price_widget" inherit_id="website_sale.product_price" name="Qasimha badge under the product price">
+        <xpath expr="//div[@itemprop='offers']" position="after">
+            <t t-call="payment_qasimha.widget_summary">
+                <t t-set="placement" t-value="'product'"/>
+                <t t-set="amount" t-value="combination_info['price']"/>
+            </t>
+        </xpath>
+    </template>
+
+    <template id="cart_total_widget" inherit_id="website_sale.total" name="Qasimha badge under the cart total">
+        <xpath expr="//div[@id='cart_total']" position="inside">
+            <t t-call="payment_qasimha.widget_summary">
+                <t t-set="placement" t-value="'cart'"/>
+                <t t-set="amount" t-value="website_sale_order.amount_total"/>
+            </t>
+        </xpath>
+    </template>
+
+</odoo>

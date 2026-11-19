@@ -1,0 +1,19 @@
+<?xml version="1.0" encoding="utf-8"?>
+<odoo noupdate="1">
+
+    <record id="payment_provider_qasimha" model="payment.provider">
+        <field name="name">Qasimha</field>
+        <field name="code">qasimha</field>
+        <field name="sequence">20</field>
+        <field name="image_128" type="base64" file="payment_qasimha/static/description/icon.png"/>
+        <field name="module_id" ref="base.module_payment_qasimha"/>
+        <field name="redirect_form_view_id" ref="redirect_form"/>
+        <field name="inline_form_view_id" ref="inline_form"/>
+        <field name="payment_method_ids" eval="[Command.set([ref('payment_method_qasimha')])]"/>
+        <field name="available_country_ids" eval="[Command.set([ref('base.sa')])]"/>
+        <field name="qasimha_environment">sandbox</field>
+        <field name="qasimha_widget_product" eval="True"/>
+        <field name="qasimha_widget_cart" eval="True"/>
+    </record>
+
+</odoo>

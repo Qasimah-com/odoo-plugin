@@ -1,0 +1,32 @@
+<?xml version="1.0" encoding="utf-8"?>
+<odoo>
+
+    <record id="payment_transaction_form" model="ir.ui.view">
+        <field name="name">Qasimha Transaction Form</field>
+        <field name="model">payment.transaction</field>
+        <field name="inherit_id" ref="payment.payment_transaction_form"/>
+        <field name="arch" type="xml">
+            <button name="action_void" position="after">
+                <field name="operation" invisible="1"/>
+                <field name="qasimha_fulfilled" invisible="1"/>
+                <button type="object"
+                        name="action_qasimha_fulfill"
+                        string="Fulfil on Qasimha"
+                        groups="base.group_system"
+                        invisible="provider_code != 'qasimha' or state != 'done' or operation == 'refund' or qasimha_fulfilled"/>
+                <button type="object"
+                        name="action_qasimha_cancel_checkout"
+                        string="Cancel Qasimha Checkout"
+                        groups="base.group_system"
+                        confirm="Cancel the open Qasimha checkout for this transaction?"
+                        invisible="provider_code != 'qasimha' or state not in ('draft', 'pending')"/>
+            </button>
+            <field name="provider_reference" position="after">
+                <field name="qasimha_order_id" invisible="provider_code != 'qasimha'"/>
+                <field name="qasimha_payment_url" widget="url" invisible="provider_code != 'qasimha' or not qasimha_payment_url"/>
+                <field name="qasimha_fulfilled" invisible="provider_code != 'qasimha' or operation == 'refund'"/>
+            </field>
+        </field>
+    </record>
+
+</odoo>

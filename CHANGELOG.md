@@ -5,7 +5,7 @@ Keep a Changelog; the module version follows Odoo's `17.0.x.y.z` convention.
 
 ## [Unreleased]
 
-## [17.0.1.0.0] - 2026-09-26
+## [17.0.0.1.0] - 2026-09-26
 
 ### Added
 

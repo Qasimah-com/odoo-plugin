@@ -8,7 +8,7 @@ requirements every Qasimha package meets are in `../../../SECURITY.md`.
 
 | Requirement | How it is met |
 |---|---|
-| Module layout, manifest, license | Standard `payment_*` layout (`__manifest__.py` with `version: 17.0.1.0.0`, `license: LGPL-3`, `category: Accounting/Payment Providers`, `depends: payment, website_sale`, `post_init_hook`/`uninstall_hook` calling `payment.setup_provider` / `reset_payment_provider`); `LICENSE` is the LGPL-3 text; `static/description/index.html` + `icon.png`. |
+| Module layout, manifest, license | Standard `payment_*` layout (`__manifest__.py` with `version: 17.0.0.1.0`, `license: LGPL-3`, `category: Accounting/Payment Providers`, `depends: payment, website_sale`, `post_init_hook`/`uninstall_hook` calling `payment.setup_provider` / `reset_payment_provider`); `LICENSE` is the LGPL-3 text; `static/description/index.html` + `icon.png`. |
 | No remote code | The instalment widget is bundled (`static/src/js/qasimha-widget.js`, minified for size, source in `widget/` of this repository) and served through `web.assets_frontend`; nothing is loaded from a remote host. The only outbound traffic is the API calls made by `qasimha/client.py` and the widget's plans lookup with the publishable key. |
 | External dependencies declared | `external_dependencies: {'python': ['requests']}` (shipped with Odoo). No other runtime dependency. |
 | Access rights | `security/ir.model.access.csv` for the one new model (`payment.qasimha.webhook.event`, `base.group_system`); the controllers use `sudo()` on purpose and read only what they need. Secret fields carry `groups="base.group_system"`. |

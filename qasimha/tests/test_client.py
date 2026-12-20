@@ -92,7 +92,7 @@ def test_post_headers_and_session_mapping():
     assert sent.headers["Accept"] == "application/json"
     assert sent.headers["Accept-Language"] == "ar"
     assert sent.headers["Content-Type"] == "application/json; charset=utf-8"
-    assert sent.headers["User-Agent"].startswith("qasimha-odoo/1.0.0 (python/")
+    assert sent.headers["User-Agent"].startswith("qasimha-odoo/0.1.0 (python/")
     assert sent.headers["User-Agent"].endswith(" odoo/17.0")
     assert UUID4.match(sent.headers["Idempotency-Key"])
     assert UUID4.match(sent.headers["X-Correlation-Id"])

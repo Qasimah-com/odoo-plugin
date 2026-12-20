@@ -1,6 +1,6 @@
 {
     'name': "Payment Provider: Qasimha",
-    'version': '17.0.1.0.0',
+    'version': '17.0.0.1.0',
     'category': 'Accounting/Payment Providers',
     'sequence': 350,
     'summary': "Pay in instalments with Qasimha (Saudi Arabia).",

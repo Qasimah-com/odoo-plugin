@@ -32,7 +32,7 @@ from .errors import (
 )
 from .outcome_rule import normalise_status
 
-VERSION = "1.0.0"
+VERSION = "0.1.0"
 API_PREFIX = "/api/v1"
 ENVIRONMENTS = {
     "production": "https://api.qasimha.com",

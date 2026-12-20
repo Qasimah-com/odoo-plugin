@@ -9,7 +9,7 @@ hosted Qasimha checkout, and marks the order paid only after it has read the Qas
 the merchant API. There is no Qasimha SDK for Python, so the module carries its own small API client
 (`qasimha/`, pure Python on `requests`) that implements the merchant API contract.
 
-- Module: `payment_qasimha` · version `17.0.1.0.0` · license LGPL-3 (see [License](#license))
+- Module: `payment_qasimha` · version `17.0.0.1.0` · license LGPL-3 (see [License](#license))
 - Depends on `payment` and `website_sale`; Python dependency `requests` (shipped with Odoo)
 - Hosts: `https://api.qasimha.com` (production) and `https://api-uat.qasimha.com` (sandbox),
   chosen by the *Qasimha Environment* setting and checked against the key prefix

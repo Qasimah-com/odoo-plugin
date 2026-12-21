@@ -55,7 +55,7 @@ def test_three_line_order_with_tax_delivery_and_discount():
     assert request["discountAmount"] == 10.0
     assert request["taxAmount"] == 29.25
     assert request["currencyCode"] == "SAR" and request["countryCode"] == "SA"
-    assert request["paymentType"] == "pay_by_instalments" and request["instalments"] == 4
+    assert "paymentType" not in request and request["instalments"] == 4
     first = request["items"][0]
     assert first["unitPrice"] == 33.34 and first["quantity"] == 3
     assert first["discountAmount"] == 0.02 and first["totalAmount"] == 100.0

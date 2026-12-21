@@ -219,7 +219,6 @@ def build_session_request(basket, return_urls, *, instalments=INSTALMENTS):
         "currencyCode": text(basket.currency, 3).upper() or "SAR",
         "countryCode": text(basket.country, 2).upper() or "SA",
         "description": optional(basket.description, 1000),
-        "paymentType": "pay_by_instalments",
         "instalments": int(instalments),
         "items": items,
         "consumer": _person(basket.consumer),
